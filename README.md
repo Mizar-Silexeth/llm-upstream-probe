@@ -32,7 +32,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/windy-0-0/llm-upstream-probe.git
+git clone https://github.com/Mizar-Silexeth/llm-upstream-probe.git
 cd llm-upstream-probe
 node bin/cli.mjs --help
 ```
